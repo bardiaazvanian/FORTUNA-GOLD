@@ -1,0 +1,984 @@
+<!DOCTYPE html><html dir="rtl" lang="fa" class="scroll-smooth"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نیم‌ست و سرویس امضای فورتونا | فورتونا گلد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#1C1917",
+            "on-primary": "#FAF8F4",
+            surface: "#FAF8F4",
+            "on-surface": "#1C1917",
+            "surface-elevated": "#FFFFFF",
+            "on-surface-elevated": "#1C1917",
+            "surface-alabaster": "#F4F0E8",
+            "on-surface-alabaster": "#1C1917",
+            "surface-sand": "#F2EDE4",
+            "on-surface-sand": "#1C1917",
+            "surface-media": "#F5F2EC",
+            "on-surface-secondary": "#57534E",
+            "on-surface-muted": "#78716C",
+            "on-surface-subtle": "#6E6860",
+            gold: "#B89352",
+            "on-gold": "#1C1917",
+            "gold-hover": "#9E7B3E",
+            "gold-ink": "#78591E",
+            "gold-tint": "#F4ECD8",
+            "on-gold-tint": "#78591E",
+            "outline-subtle": "#EAE4DA",
+            "outline-divider": "#F0ECE4",
+            "outline-strong": "#D6CFC3",
+            "outline-sand": "#E2D9CB",
+            "dark-banner": "#171412",
+            "on-dark-banner": "#FAF8F4",
+            "on-dark-muted": "#E7E2D8"
+          },
+          fontFamily: {
+            sans: ["Vazirmatn", "sans-serif"]
+          },
+          fontSize: {
+            "headline-lg": ["30px", { lineHeight: "42px", fontWeight: "700" }],
+            "headline-md": ["24px", { lineHeight: "34px", fontWeight: "700" }],
+            "title-lg": ["18px", { lineHeight: "28px", fontWeight: "600" }],
+            "title-md": ["15px", { lineHeight: "24px", fontWeight: "600" }],
+            "body-md": ["14px", { lineHeight: "24px", fontWeight: "400" }],
+            "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }],
+            "label-lg": ["14px", { lineHeight: "20px", fontWeight: "500" }],
+            "label-md": ["12px", { lineHeight: "18px", fontWeight: "500" }],
+            "label-sm": ["11px", { lineHeight: "16px", fontWeight: "500" }]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        max-width: 100%;
+        font-family: "Vazirmatn", sans-serif;
+        letter-spacing: 0px;
+      }
+      body {
+        overscroll-behavior: none;
+        background-color: #FAF8F4;
+        color: #1C1917;
+      }
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .accordion-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body id="top" class="bg-surface text-on-surface font-sans antialiased">
+
+  <!-- TOP GOLD RATE BAR & STICKY HEADER -->
+  <header class="sticky top-0 z-50 w-full bg-surface/95 backdrop-blur-md border-b border-outline-subtle">
+    <!-- Top Gold Rate Bar -->
+    <div class="bg-primary text-on-primary min-h-[32px] py-1 px-3 flex items-center justify-center lg:justify-between">
+      <div class="w-full max-w-[1280px] mx-auto lg:px-6 flex items-center justify-center lg:justify-between text-[11px] leading-4">
+        <div class="flex items-center gap-1.5 tabular-nums whitespace-nowrap">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold inline-block shrink-0"></span>
+          <span class="text-on-dark-muted">نرخ لحظه‌ای طلای ۱۸ عیار:</span>
+          <strong class="font-semibold text-on-primary">۴,۶۵۰,۰۰۰ تومان</strong>
+        </div>
+        <div class="hidden lg:flex items-center gap-4 text-on-dark-muted">
+          <span>ارسال بیمه‌شده به سراسر کشور</span>
+          <span>•</span>
+          <span>ضمانت اصالت و فاکتور رسمی</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header Row -->
+    <div class="max-w-[1280px] mx-auto h-[56px] lg:h-[76px] px-3 sm:px-6 flex items-center justify-between gap-2">
+      <!-- Back + Brand -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="../fortuna-gold-home/FortunaGoldHome.html" aria-label="بازگشت به خانه" class="lg:hidden w-8 h-8 rounded-full bg-surface-alabaster flex items-center justify-center text-on-surface hover:bg-surface-sand transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 5l7 7-7 7"></path>
+          </svg>
+        </a>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html" class="flex items-center gap-2 shrink-0">
+          <span class="w-8 h-8 lg:w-9 lg:h-9 rounded-full border border-gold/60 bg-surface-elevated flex items-center justify-center text-gold-ink shrink-0">
+            <svg class="w-4 h-4 lg:w-5 lg:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3h12l4 6-10 12L2 9l4-6z"></path>
+              <path d="M2 9h20"></path>
+              <path d="M12 21L8.5 9 12 3l3.5 6L12 21z"></path>
+            </svg>
+          </span>
+          <div class="flex flex-col">
+            <span class="text-sm lg:text-title-lg font-bold text-on-surface tracking-tight leading-tight">فورتونا گلد</span>
+            <span class="hidden sm:block text-[10px] lg:text-label-sm text-on-surface-muted">گالری تخصصی طلای ۱۸ عیار</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-body-sm font-medium text-on-surface-secondary">
+        <a href="../fortuna-gold-home/FortunaGoldHome.html" class="hover:text-on-surface transition-colors">خانه</a>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html#categories" class="hover:text-on-surface transition-colors">دسته‌بندی‌ها</a>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html#newest-products" class="text-gold-ink font-semibold">جدیدترین‌ها</a>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html#popular-products" class="hover:text-on-surface transition-colors">محبوب‌ترین‌ها</a>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html#signature" class="hover:text-on-surface transition-colors">کالکشن امضا</a>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html#gallery-map" class="hover:text-on-surface transition-colors">گالری حضوری</a>
+      </nav>
+
+      <!-- Utility Icons -->
+      <div class="flex items-center gap-1 lg:gap-2 shrink-0">
+        <button id="wishlist-header-btn" type="button" aria-label="علاقه‌مندی‌ها" class="relative w-8 h-8 lg:w-9 lg:h-9 rounded-full flex items-center justify-center text-on-surface-secondary hover:bg-surface-alabaster hover:text-on-surface transition-colors">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-7-4.35-9.33-8.36C.7 9.25 2.4 5 6.3 5c2.1 0 3.7 1.15 4.7 2.5C12 6.15 13.6 5 15.7 5c3.9 0 5.6 4.25 3.63 7.64C19 16.65 12 21 12 21z"></path>
+          </svg>
+          <span id="wishlist-badge" class="hidden absolute -top-0.5 -left-0.5 min-w-[16px] h-4 px-1 rounded-full bg-gold text-on-primary text-[10px] font-bold items-center justify-center tabular-nums">۰</span>
+        </button>
+        <button id="header-cart-btn" type="button" aria-label="سبد خرید" class="relative w-8 h-8 lg:w-9 lg:h-9 rounded-full flex items-center justify-center text-on-surface-secondary hover:bg-surface-alabaster hover:text-on-surface transition-colors">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l1 13H5L6 7z"></path>
+            <path d="M9 7V6a3 3 0 016 0v1"></path>
+          </svg>
+          <span id="cart-badge" class="hidden absolute -top-0.5 -left-0.5 min-w-[16px] h-4 px-1 rounded-full bg-primary text-on-primary text-[10px] font-bold items-center justify-center tabular-nums">۰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full">
+    <!-- BREADCRUMB -->
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 pt-3 pb-2 lg:pt-6 lg:pb-4">
+      <nav aria-label="مسیر صفحه" class="flex items-center gap-1.5 text-[11px] lg:text-label-md text-on-surface-muted overflow-x-auto no-scrollbar whitespace-nowrap">
+        <a href="../fortuna-gold-home/FortunaGoldHome.html" class="hover:text-on-surface transition-colors">خانه</a>
+        <span>/</span>
+        <a href="../fortuna-gold-home/FortunaGoldHome.html#categories" class="hover:text-on-surface transition-colors">نیم‌ست و سرویس طلا</a>
+        <span>/</span>
+        <span class="text-on-surface font-medium truncate">نیم‌ست و سرویس امضای فورتونا</span>
+      </nav>
+    </div>
+
+    <!-- 1. PRODUCT HERO SPLIT -->
+    <section class="max-w-[1280px] mx-auto px-4 sm:px-6 pb-6 lg:pb-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-start">
+
+        <!-- GALLERY COLUMN (6 cols) -->
+        <div class="lg:col-span-6 space-y-3">
+          <div class="relative aspect-square rounded-2xl overflow-hidden bg-surface-media border border-outline-subtle">
+            <img id="main-product-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCj4fGILJrWIsnIGl6y0rhOOgMwRLiS4lvrTMMFJJG2eqj8cQfes8hptl-g82DwEtHt13excP7UFaBaXy1XaXjpTqvhHFl8KpocLxuev9Hnqz5qrFfFNATje3yrUsMAnnf_7DaFwXInYRk6m1pwit4Yd9NhbyoUf_b_kty29nudHUF1-OEJAYybfXBKTOffnx_JAhtV_6Gin7LIxaLMdhGbcWqHlAMd2CCwS1-RwY" alt="نیم‌ست و سرویس امضای فورتونا" class="w-full h-full object-cover object-center transition-opacity duration-300">
+            <div class="absolute top-3 right-3 flex items-center gap-1.5">
+              <span class="px-2.5 py-1 rounded-full bg-surface-elevated/90 backdrop-blur-sm text-gold-ink text-[11px] font-semibold">امضای فورتونا</span>
+              <span class="px-2.5 py-1 rounded-full bg-primary/85 backdrop-blur-sm text-on-primary text-[11px] font-medium">۱۸ عیار</span>
+            </div>
+            <div class="absolute top-3 left-3 flex items-center gap-1.5">
+              <button id="main-wishlist-btn" type="button" aria-label="افزودن به علاقه‌مندی‌ها" class="wishlist-btn w-8 h-8 rounded-full bg-surface-elevated/90 backdrop-blur-sm flex items-center justify-center text-on-surface-muted hover:text-gold-ink transition-colors shadow-sm">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.35-9.33-8.36C.7 9.25 2.4 5 6.3 5c2.1 0 3.7 1.15 4.7 2.5C12 6.15 13.6 5 15.7 5c3.9 0 5.6 4.25 3.63 7.64C19 16.65 12 21 12 21z"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Thumbnails -->
+          <div class="grid grid-cols-4 gap-2.5">
+            <button type="button" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-surface-media ring-2 ring-gold transition-all" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCj4fGILJrWIsnIGl6y0rhOOgMwRLiS4lvrTMMFJJG2eqj8cQfes8hptl-g82DwEtHt13excP7UFaBaXy1XaXjpTqvhHFl8KpocLxuev9Hnqz5qrFfFNATje3yrUsMAnnf_7DaFwXInYRk6m1pwit4Yd9NhbyoUf_b_kty29nudHUF1-OEJAYybfXBKTOffnx_JAhtV_6Gin7LIxaLMdhGbcWqHlAMd2CCwS1-RwY">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCj4fGILJrWIsnIGl6y0rhOOgMwRLiS4lvrTMMFJJG2eqj8cQfes8hptl-g82DwEtHt13excP7UFaBaXy1XaXjpTqvhHFl8KpocLxuev9Hnqz5qrFfFNATje3yrUsMAnnf_7DaFwXInYRk6m1pwit4Yd9NhbyoUf_b_kty29nudHUF1-OEJAYybfXBKTOffnx_JAhtV_6Gin7LIxaLMdhGbcWqHlAMd2CCwS1-RwY" alt="نمای سرویس" class="w-full h-full object-cover">
+            </button>
+            <button type="button" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-surface-media border border-outline-subtle hover:border-gold transition-all" data-src="../../images/cat_set.jpg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBz90KjuzqtAao1RLhgv3bKCmY2_GMTuYqftjMHeIj9Swiqxtb3bFIAdp_KOlhdoXsPWOxUw4riSrxkEpAonYxbuoCQ1UCcj9LZNW-AZ5uYZFonRR_we-P23AlUhgB7znhzoxpj9IGKQw-FTvgAduhDG8YXp9LDbtPI1Y4CBeK2wX9N-ohSG9-QJa9JSOjTDGYV54KGD6oBl5zw8BpatqN7JzDFoYfGCQC06rID7apa" alt="نمای جزئیات ست" class="w-full h-full object-cover">
+            </button>
+            <button type="button" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-surface-media border border-outline-subtle hover:border-gold transition-all" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2U4to4DeWeL9d_icavH_ShzrxTt40ECZHQou0OCVjuTVMUJRueQ3hV6EHnQ7kOb7hjXHWvpetzvP8xeP9-Uq65GI0Qzu-mbkSIIXcGwZdfQOWJeI3cZ4jDCklgeWzeegbqbCQsnm08ZNDuwJpA2ixAsYfIrlBvp4uTE4JgVwib8CTupeTtQBpBnHhMmguBD7oneCLiK8qu3jTbv6WEpJK6QDFkjTZ2YsRvRd4AKo">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2U4to4DeWeL9d_icavH_ShzrxTt40ECZHQou0OCVjuTVMUJRueQ3hV6EHnQ7kOb7hjXHWvpetzvP8xeP9-Uq65GI0Qzu-mbkSIIXcGwZdfQOWJeI3cZ4jDCklgeWzeegbqbCQsnm08ZNDuwJpA2ixAsYfIrlBvp4uTE4JgVwib8CTupeTtQBpBnHhMmguBD7oneCLiK8qu3jTbv6WEpJK6QDFkjTZ2YsRvRd4AKo" alt="نمای استفاده" class="w-full h-full object-cover">
+            </button>
+            <button type="button" class="thumb-btn aspect-square rounded-xl overflow-hidden bg-surface-media border border-outline-subtle hover:border-gold transition-all" data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuB24AEXval0UkFMe35Q3qwcoFJsQmGU86xSgp19J9Ksm8-tY06j-aMZXG0o782HXI1qMN8rvvEI5HTxBwf1x3PqVzOf6JcwOxEOU3zy5qpCI_oqt6TRSTKhyZUqlpfvYqYNKrKVchNQbINnDRoiyoIyVpNhotgCwAFYkcbYbbpySQkSPUCrCT1gWW7V2rxY2vrdPQR9wvwj_wehoaqdaTRd220QEAvXm6IQh1K0dpM">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB24AEXval0UkFMe35Q3qwcoFJsQmGU86xSgp19J9Ksm8-tY06j-aMZXG0o782HXI1qMN8rvvEI5HTxBwf1x3PqVzOf6JcwOxEOU3zy5qpCI_oqt6TRSTKhyZUqlpfvYqYNKrKVchNQbINnDRoiyoIyVpNhotgCwAFYkcbYbbpySQkSPUCrCT1gWW7V2rxY2vrdPQR9wvwj_wehoaqdaTRd220QEAvXm6IQh1K0dpM" alt="ساخت دست‌ساز" class="w-full h-full object-cover">
+            </button>
+          </div>
+        </div>
+
+        <!-- BUY BOX COLUMN (6 cols) -->
+        <div class="lg:col-span-6 space-y-4 lg:space-y-5">
+          <!-- Meta Row -->
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-on-surface-muted tabular-nums">
+            <div class="flex items-center gap-2">
+              <span class="text-gold-ink font-semibold">کالکشن امضای فورتونا</span>
+              <span class="text-outline-strong">|</span>
+              <span>کد: FG-۱۴۰۵-۳۰</span>
+            </div>
+            <div class="flex items-center gap-1 text-on-surface">
+              <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+              <strong class="font-semibold">۵.۰</strong>
+              <span class="text-on-surface-muted">(۱۶ دیدگاه)</span>
+            </div>
+          </div>
+
+          <!-- Title & Subtitle -->
+          <div class="space-y-1.5">
+            <h1 class="text-[20px] sm:text-headline-md lg:text-headline-lg font-bold text-on-surface leading-snug">
+              نیم‌ست و سرویس امضای فورتونا
+            </h1>
+            <p class="text-body-sm lg:text-body-md text-on-surface-secondary">
+              مجموعه هماهنگ طلای ۱۸ عیار با طراحی معاصر و بسته‌بندی جعبه مخمل اختصاصی، قابل انتخاب به صورت نیم‌ست یا سرویس کامل.
+            </p>
+          </div>
+
+          <!-- Gold Color Selector -->
+          <div class="space-y-2 pt-1">
+            <div class="flex items-center justify-between text-xs lg:text-body-sm">
+              <span class="font-medium text-on-surface">رنگ طلا: <strong id="selected-color-label" class="text-gold-ink font-semibold">زرد ۱۸ عیار</strong></span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <button type="button" class="color-btn flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-elevated border-2 border-gold text-xs font-medium text-on-surface" data-color="زرد ۱۸ عیار">
+                <span class="w-4 h-4 rounded-full bg-[#D8B467] border border-outline-strong"></span>
+                <span>زرد</span>
+              </button>
+              <button type="button" class="color-btn flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-elevated border border-outline-subtle text-xs font-medium text-on-surface-secondary hover:border-gold" data-color="رزگلد ۱۸ عیار">
+                <span class="w-4 h-4 rounded-full bg-[#CFA08C] border border-outline-strong"></span>
+                <span>رزگلد</span>
+              </button>
+              <button type="button" class="color-btn flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-elevated border border-outline-subtle text-xs font-medium text-on-surface-secondary hover:border-gold" data-color="سفید ۱۸ عیار">
+                <span class="w-4 h-4 rounded-full bg-[#E3E1DC] border border-outline-strong"></span>
+                <span>سفید</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Set Configuration Selector -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs lg:text-body-sm">
+              <span class="font-medium text-on-surface">ترکیب سرویس: <strong id="selected-size-label" class="text-gold-ink font-semibold tabular-nums">نیم‌ست (گردنبند + گوشواره)</strong></span>
+              <button id="open-size-guide" type="button" class="text-gold-ink font-medium hover:underline">جدول اجزا و سایز ←</button>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" class="size-btn py-2 px-1.5 rounded-lg border-2 border-gold bg-gold-tint/40 text-xs font-bold text-on-surface" data-size="نیم‌ست (گردنبند + گوشواره)" data-weight="7.40">نیم‌ست ۲ تکه</button>
+              <button type="button" class="size-btn py-2 px-1.5 rounded-lg border border-outline-subtle bg-surface-elevated text-xs font-medium text-on-surface-secondary hover:border-gold" data-size="ست ۳ تکه (+ دستبند)" data-weight="11.80">ست ۳ تکه</button>
+              <button type="button" class="size-btn py-2 px-1.5 rounded-lg border border-outline-subtle bg-surface-elevated text-xs font-medium text-on-surface-secondary hover:border-gold" data-size="سرویس کامل ۴ تکه" data-weight="14.90">سرویس کامل</button>
+            </div>
+          </div>
+
+          <!-- Chain Length Selector for Set -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs lg:text-body-sm">
+              <span class="font-medium text-on-surface">طول زنجیر گردنبند: <strong id="selected-variant-label" class="text-gold-ink font-semibold tabular-nums">۴۵ سانتی‌متر</strong></span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 tabular-nums">
+              <button type="button" class="variant-btn py-2 px-2 rounded-lg border border-outline-subtle bg-surface-elevated text-xs font-medium text-on-surface-secondary hover:border-gold" data-variant="۴۲ سانتی‌متر" data-weight-delta="-0.25">۴۲ سانت</button>
+              <button type="button" class="variant-btn py-2 px-2 rounded-lg border-2 border-gold bg-gold-tint/40 text-xs font-bold text-on-surface" data-variant="۴۵ سانتی‌متر" data-weight-delta="0">۴۵ سانت</button>
+              <button type="button" class="variant-btn py-2 px-2 rounded-lg border border-outline-subtle bg-surface-elevated text-xs font-medium text-on-surface-secondary hover:border-gold" data-variant="۵۰ سانتی‌متر" data-weight-delta="0.40">۵۰ سانت</button>
+            </div>
+          </div>
+
+          <!-- Live Gold Price Breakdown Card -->
+          <div class="rounded-xl bg-surface-alabaster border border-outline-subtle p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <span class="block text-[11px] text-on-surface-muted">قیمت نهایی با احتساب وزن و اجرت</span>
+                <div id="pdp-live-price" class="text-[22px] lg:text-headline-md font-bold text-on-surface tabular-nums mt-0.5">
+                  ۳۹,۵۵۰,۰۰۰<span class="text-xs font-normal text-on-surface-secondary mr-1">تومان</span>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-surface-elevated border border-outline-subtle text-[10px] font-medium text-gold-ink whitespace-nowrap">
+                به‌روزرسانی لحظه‌ای
+              </span>
+            </div>
+
+            <div class="pt-2.5 border-t border-outline-sand grid grid-cols-3 gap-2 text-center text-[11px] lg:text-label-md tabular-nums">
+              <div class="border-l border-outline-sand">
+                <span class="block text-on-surface-muted">وزن مجموع</span>
+                <strong id="pdp-weight" class="font-semibold text-on-surface">۷.۴۰ گرم</strong>
+              </div>
+              <div class="border-l border-outline-sand">
+                <span class="block text-on-surface-muted">اجرت ساخت</span>
+                <strong class="font-semibold text-on-surface">۱۵٪</strong>
+              </div>
+              <div>
+                <span class="block text-on-surface-muted">عیار استاندارد</span>
+                <strong class="font-semibold text-on-surface">۱۸ عیار (۷۵۰)</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desktop Primary CTA Row -->
+          <div class="hidden lg:flex items-center gap-3 pt-1">
+            <button id="desktop-add-to-cart" type="button" class="flex-1 py-3.5 px-6 rounded-xl bg-primary text-on-primary text-body-md font-semibold hover:bg-gold hover:text-on-gold transition-colors flex items-center justify-center gap-2">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 7h12l1 13H5L6 7z"></path>
+                <path d="M9 7V6a3 3 0 016 0v1"></path>
+              </svg>
+              <span>افزودن به سبد خرید</span>
+            </button>
+            <a href="tel:02122654320" class="py-3.5 px-5 rounded-xl bg-surface-elevated border border-outline-subtle text-on-surface text-body-sm font-medium hover:bg-surface-alabaster transition-colors whitespace-nowrap">
+              مشاوره خرید تلفنی
+            </a>
+          </div>
+
+          <!-- 3-Column Trust Strip -->
+          <div class="grid grid-cols-3 gap-1.5 text-[10px] lg:text-label-md text-center bg-surface-elevated border border-outline-subtle rounded-xl py-2.5 px-2 text-on-surface-secondary font-medium">
+            <div class="flex items-center justify-center gap-1 border-l border-outline-divider">
+              <svg class="w-4 h-4 text-gold-ink shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+              </svg>
+              <span>ضمانت اصالت</span>
+            </div>
+            <div class="flex items-center justify-center gap-1 border-l border-outline-divider">
+              <svg class="w-4 h-4 text-gold-ink shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+              </svg>
+              <span>فاکتور رسمی</span>
+            </div>
+            <div class="flex items-center justify-center gap-1">
+              <svg class="w-4 h-4 text-gold-ink shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path>
+              </svg>
+              <span>ارسال بیمه‌شده</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PRODUCT SPECS & DETAILS TABS -->
+    <section class="w-full bg-surface-alabaster py-6 lg:py-12">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6">
+        <div class="bg-surface-elevated border border-outline-subtle rounded-2xl overflow-hidden">
+          <!-- Tab Headers -->
+          <div class="flex border-b border-outline-subtle overflow-x-auto no-scrollbar">
+            <button type="button" class="pdp-tab-btn px-5 py-3.5 text-xs lg:text-body-md font-semibold text-gold-ink border-b-2 border-gold whitespace-nowrap" data-tab="specs">مشخصات فنی</button>
+            <button type="button" class="pdp-tab-btn px-5 py-3.5 text-xs lg:text-body-md font-medium text-on-surface-muted hover:text-on-surface whitespace-nowrap" data-tab="story">طراحی و نگهداری</button>
+            <button type="button" class="pdp-tab-btn px-5 py-3.5 text-xs lg:text-body-md font-medium text-on-surface-muted hover:text-on-surface whitespace-nowrap" data-tab="shipping">ارسال و بازگشت</button>
+          </div>
+
+          <!-- Tab 1: Specs -->
+          <div id="tab-specs" class="pdp-tab-panel p-4 sm:p-6 lg:p-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2.5 text-xs lg:text-body-sm tabular-nums">
+              <div class="flex items-center justify-between py-2 border-b border-outline-divider">
+                <span class="text-on-surface-muted">عیار طلا</span>
+                <span class="font-medium text-on-surface">۱۸ عیار استاندارد (۷۵۰)</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-divider">
+                <span class="text-on-surface-muted">اجزای قابل انتخاب</span>
+                <span class="font-medium text-on-surface">نیم‌ست ۲ تکه، ۳ تکه یا سرویس ۴ تکه</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-divider">
+                <span class="text-on-surface-muted">طول زنجیر گردنبند</span>
+                <span class="font-medium text-on-surface">۴۲، ۴۵ و ۵۰ سانتی‌متر</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-divider">
+                <span class="text-on-surface-muted">بسته‌بندی اختصاصی</span>
+                <span class="font-medium text-on-surface">جعبه مخمل تشریفاتی سرویس + ساک هدیه</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-divider">
+                <span class="text-on-surface-muted">اجرت ساخت</span>
+                <span class="font-medium text-on-surface">۱۵ درصد</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-divider">
+                <span class="text-on-surface-muted">مدارک همراه</span>
+                <span class="font-medium text-on-surface">فاکتور رسمی تفکیک‌شده + شناسنامه</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Story -->
+          <div id="tab-story" class="pdp-tab-panel hidden p-4 sm:p-6 lg:p-8 space-y-3 text-body-sm text-on-surface-secondary leading-relaxed">
+            <p>
+              نیم‌ست و سرویس امضای فورتونا با الهام از تناسب‌های هندسی کلاسیک طراحی شده است تا هر قطعه در کنار دیگری هارمونی کاملی بسازد. می‌توانید بسته به نیاز، نیم‌ست دو تکه یا سرویس کامل چهار تکه را انتخاب کنید.
+            </p>
+            <p>
+              در فاکتور رسمی همراه، وزن دقیق تک‌تک قطعات به صورت جداگانه و شفاف درج می‌گردد.
+            </p>
+          </div>
+
+          <!-- Tab 3: Shipping -->
+          <div id="tab-shipping" class="pdp-tab-panel hidden p-4 sm:p-6 lg:p-8 space-y-3 text-body-sm text-on-surface-secondary leading-relaxed">
+            <p>
+              ارسال تمامی نیم‌ست‌ها و سرویس‌های فورتونا با بیمه کامل تا سقف ارزش واقعی کالا و پیک اختصاصی رایگان در تهران انجام می‌شود.
+            </p>
+            <p>
+              امکان تنظیم سایز انگشتر یا طول زنجیر سرویس پیش از ارسال یا تا ۷ روز پس از تحویل به صورت رایگان فراهم است.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CUSTOMER REVIEWS -->
+    <section class="max-w-[1280px] mx-auto px-4 sm:px-6 py-6 lg:py-12">
+      <div class="flex items-center justify-between mb-4 lg:mb-6">
+        <div>
+          <span class="block text-[10px] lg:text-label-md text-gold-ink font-medium">تجربه خریداران</span>
+          <h2 class="text-[16px] sm:text-headline-md font-bold text-on-surface">دیدگاه مشتریان فورتونا گلد</h2>
+        </div>
+        <div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-alabaster border border-outline-subtle text-xs font-semibold tabular-nums">
+          <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+          </svg>
+          <span>۵.۰ از ۵</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
+        <div class="bg-surface-elevated border border-outline-subtle rounded-xl p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs">
+            <div class="flex items-center gap-2">
+              <strong class="font-semibold text-on-surface">یلدا فلاح</strong>
+              <span class="px-2 py-0.5 rounded-full bg-gold-tint text-on-gold-tint text-[10px] font-medium">خریدار تاییدشده</span>
+            </div>
+            <span class="text-on-surface-muted tabular-nums">۱۴۰۵/۰۸/۰۴</span>
+          </div>
+          <p class="text-body-sm text-on-surface-secondary leading-relaxed">
+            سرویس کامل ۴ تکه رو برای مراسم نامزدی خریدیم. ظرافت کار و بسته‌بندی جعبه مخمل تشریفاتیش واقعاً در حد برندهای بین‌المللی بود.
+          </p>
+        </div>
+
+        <div class="bg-surface-elevated border border-outline-subtle rounded-xl p-4 space-y-2">
+          <div class="flex items-center justify-between text-xs">
+            <div class="flex items-center gap-2">
+              <strong class="font-semibold text-on-surface">نیلوفر بهرامی</strong>
+              <span class="px-2 py-0.5 rounded-full bg-gold-tint text-on-gold-tint text-[10px] font-medium">خریدار تاییدشده</span>
+            </div>
+            <span class="text-on-surface-muted tabular-nums">۱۴۰۵/۰۷/۱۸</span>
+          </div>
+          <p class="text-body-sm text-on-surface-secondary leading-relaxed">
+            خیلی خوبه که می‌شد فقط نیم‌ست ۲ تکه یا ۳ تکه رو انتخاب کرد. وزن هر قطعه جداگانه روی فاکتور نوشته شده بود.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. RELATED PRODUCTS -->
+    <section class="w-full bg-surface-alabaster py-6 lg:py-14">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6">
+        <div class="flex flex-nowrap items-center justify-between gap-2 mb-3.5 lg:mb-8">
+          <div>
+            <span class="block text-[10px] lg:text-label-md text-gold-ink font-medium">پیشنهادهای مشابه</span>
+            <h2 class="text-[16px] sm:text-headline-md lg:text-headline-lg font-bold text-on-surface">محصولاتی که با این انتخاب ست می‌شوند</h2>
+          </div>
+          <a href="../fortuna-gold-home/FortunaGoldHome.html#popular-products" class="text-xs font-medium text-gold-ink shrink-0 whitespace-nowrap lg:px-4 lg:py-2 lg:rounded-lg lg:border lg:border-outline-subtle lg:bg-surface-elevated lg:text-on-surface lg:hover:bg-primary lg:hover:text-on-primary transition-colors">
+            مشاهده همه ←
+          </a>
+        </div>
+
+        <div class="flex overflow-x-auto snap-x snap-mandatory gap-3 pb-2 -mx-4 px-4 no-scrollbar lg:grid lg:grid-cols-4 lg:gap-6 lg:mx-0 lg:px-0 lg:overflow-visible">
+          <!-- Related 1 -->
+          <article class="product-card group flex flex-col bg-surface-elevated border border-outline-subtle rounded-xl overflow-hidden w-[166px] sm:w-[200px] shrink-0 snap-start lg:w-auto hover:border-gold transition-colors" data-id="p5" data-title="انگشتر سه‌رنگ فورتونا" data-weight="4.10" data-fee="13" data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuBxTtjXdd1k9pCcFAj5NxQiw0ayqp_ZeFqoRNT5uRIzm5RXXX19m0Ll1aU04CJFiQFiVedn8J5ndu1T___75SRnkWhrRVmYPipAnu033-VMj_TUcQSwI4CsVyDhHBYGwwHz8rhOWWEMhkFqzW9071xRJyoX0VOIQ3mchFRX5YdPcQYgjQJeeKYcpQdRCg1FR_ceXZNkZKXtXPilhEzKSpu2QaD51e9Uy7VBFbbIsN4">
+            <div class="relative aspect-square bg-surface-media overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxTtjXdd1k9pCcFAj5NxQiw0ayqp_ZeFqoRNT5uRIzm5RXXX19m0Ll1aU04CJFiQFiVedn8J5ndu1T___75SRnkWhrRVmYPipAnu033-VMj_TUcQSwI4CsVyDhHBYGwwHz8rhOWWEMhkFqzW9071xRJyoX0VOIQ3mchFRX5YdPcQYgjQJeeKYcpQdRCg1FR_ceXZNkZKXtXPilhEzKSpu2QaD51e9Uy7VBFbbIsN4" alt="انگشتر سه‌رنگ فورتونا" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-gold-tint text-on-gold-tint text-[10px] font-semibold">محبوب</span>
+              <button type="button" aria-label="افزودن به علاقه‌مندی‌ها" class="wishlist-btn absolute top-2 left-2 w-7 h-7 rounded-full bg-surface-elevated/90 backdrop-blur-sm flex items-center justify-center text-on-surface-muted hover:text-gold-ink transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.35-9.33-8.36C.7 9.25 2.4 5 6.3 5c2.1 0 3.7 1.15 4.7 2.5C12 6.15 13.6 5 15.7 5c3.9 0 5.6 4.25 3.63 7.64C19 16.65 12 21 12 21z"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="p-2.5 lg:p-4 flex flex-col flex-1 justify-between gap-2 lg:gap-3">
+              <div class="space-y-1">
+                <h3 class="text-[13px] lg:text-title-md font-semibold text-on-surface truncate">انگشتر سه‌رنگ فورتونا</h3>
+                <p class="text-[10px] lg:text-label-md text-on-surface-muted truncate tabular-nums">
+                  ۴.۱۰ گرم<span class="mx-1 text-outline-strong">|</span>اجرت ۱۳٪<span class="hidden sm:inline"> • ۱۸ عیار</span>
+                </p>
+              </div>
+              <div class="pt-1.5 border-t border-outline-divider flex items-center justify-between gap-1.5">
+                <div class="min-w-0">
+                  <span class="product-price block text-[12.5px] sm:text-[13px] lg:text-title-md font-bold text-on-surface whitespace-nowrap tabular-nums"></span>
+                </div>
+                <button type="button" aria-label="افزودن به سبد خرید" class="add-to-cart-btn w-7 h-7 lg:w-9 lg:h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center hover:bg-gold hover:text-on-gold transition-colors shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 7h12l1 13H5L6 7z"></path>
+                    <path d="M9 7V6a3 3 0 016 0v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Related 2 -->
+          <article class="product-card group flex flex-col bg-surface-elevated border border-outline-subtle rounded-xl overflow-hidden w-[166px] sm:w-[200px] shrink-0 snap-start lg:w-auto hover:border-gold transition-colors" data-id="p2" data-title="گردنبند زنجیری ظریف" data-weight="3.80" data-fee="14" data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuD2kSwOa874WlVs3sIJsFPnCE7nbKU58-8kib_Rl8crj4zY9v91C9P479glc7QD9dtxmHxGiKTZNu3sBIJovQVTOjG69HdJ2KCAFhya5lLV8yvQQyh3vFKSIkgK_JkfAKY_O_HAait-9FXXBdM1Jj0WH_v-LreBM9GZA4mO8TNS64OvBcxDD9KyBSeX5nqRWfkSmvIGqAUNfTXg5TS_LU81aU9nHFdyi0Dm1zkMMfQ">
+            <div class="relative aspect-square bg-surface-media overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2kSwOa874WlVs3sIJsFPnCE7nbKU58-8kib_Rl8crj4zY9v91C9P479glc7QD9dtxmHxGiKTZNu3sBIJovQVTOjG69HdJ2KCAFhya5lLV8yvQQyh3vFKSIkgK_JkfAKY_O_HAait-9FXXBdM1Jj0WH_v-LreBM9GZA4mO8TNS64OvBcxDD9KyBSeX5nqRWfkSmvIGqAUNfTXg5TS_LU81aU9nHFdyi0Dm1zkMMfQ" alt="گردنبند زنجیری ظریف" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-surface-elevated/90 backdrop-blur-sm text-gold-ink text-[10px] font-semibold">جدید</span>
+              <button type="button" aria-label="افزودن به علاقه‌مندی‌ها" class="wishlist-btn absolute top-2 left-2 w-7 h-7 rounded-full bg-surface-elevated/90 backdrop-blur-sm flex items-center justify-center text-on-surface-muted hover:text-gold-ink transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.35-9.33-8.36C.7 9.25 2.4 5 6.3 5c2.1 0 3.7 1.15 4.7 2.5C12 6.15 13.6 5 15.7 5c3.9 0 5.6 4.25 3.63 7.64C19 16.65 12 21 12 21z"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="p-2.5 lg:p-4 flex flex-col flex-1 justify-between gap-2 lg:gap-3">
+              <div class="space-y-1">
+                <h3 class="text-[13px] lg:text-title-md font-semibold text-on-surface truncate">گردنبند زنجیری ظریف</h3>
+                <p class="text-[10px] lg:text-label-md text-on-surface-muted truncate tabular-nums">
+                  ۳.۸۰ گرم<span class="mx-1 text-outline-strong">|</span>اجرت ۱۴٪<span class="hidden sm:inline"> • ۱۸ عیار</span>
+                </p>
+              </div>
+              <div class="pt-1.5 border-t border-outline-divider flex items-center justify-between gap-1.5">
+                <div class="min-w-0">
+                  <span class="product-price block text-[12.5px] sm:text-[13px] lg:text-title-md font-bold text-on-surface whitespace-nowrap tabular-nums"></span>
+                </div>
+                <button type="button" aria-label="افزودن به سبد خرید" class="add-to-cart-btn w-7 h-7 lg:w-9 lg:h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center hover:bg-gold hover:text-on-gold transition-colors shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 7h12l1 13H5L6 7z"></path>
+                    <path d="M9 7V6a3 3 0 016 0v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Related 3 -->
+          <article class="product-card group flex flex-col bg-surface-elevated border border-outline-subtle rounded-xl overflow-hidden w-[166px] sm:w-[200px] shrink-0 snap-start lg:w-auto hover:border-gold transition-colors" data-id="p3" data-title="دستبند بنگل کلاسیک" data-weight="6.20" data-fee="10" data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuDwGPhUgak0BwYyzwUQx3Q5XjIT8sXTh0uhPlWULEyUMHHi-N_RONajVMSaZg88G_WyYadrMstQoz8qc3AsTCzNZ8ahWoJzmsDtkRV5YE_r8aBsb4enQ2Znxb88RVoVB_uDHAEpe7phxJGRixAsrItBg-a9eI6tZBQCyy6p51p_0ldFlmy7ndxUAI-3DyfqaUrc4ZrAR6QmHqknTkJTV63f52fAwGpRw2erg93zkv4">
+            <div class="relative aspect-square bg-surface-media overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwGPhUgak0BwYyzwUQx3Q5XjIT8sXTh0uhPlWULEyUMHHi-N_RONajVMSaZg88G_WyYadrMstQoz8qc3AsTCzNZ8ahWoJzmsDtkRV5YE_r8aBsb4enQ2Znxb88RVoVB_uDHAEpe7phxJGRixAsrItBg-a9eI6tZBQCyy6p51p_0ldFlmy7ndxUAI-3DyfqaUrc4ZrAR6QmHqknTkJTV63f52fAwGpRw2erg93zkv4" alt="دستبند بنگل کلاسیک" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-surface-elevated/90 backdrop-blur-sm text-gold-ink text-[10px] font-semibold">جدید</span>
+              <button type="button" aria-label="افزودن به علاقه‌مندی‌ها" class="wishlist-btn absolute top-2 left-2 w-7 h-7 rounded-full bg-surface-elevated/90 backdrop-blur-sm flex items-center justify-center text-on-surface-muted hover:text-gold-ink transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.35-9.33-8.36C.7 9.25 2.4 5 6.3 5c2.1 0 3.7 1.15 4.7 2.5C12 6.15 13.6 5 15.7 5c3.9 0 5.6 4.25 3.63 7.64C19 16.65 12 21 12 21z"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="p-2.5 lg:p-4 flex flex-col flex-1 justify-between gap-2 lg:gap-3">
+              <div class="space-y-1">
+                <h3 class="text-[13px] lg:text-title-md font-semibold text-on-surface truncate">دستبند بنگل کلاسیک</h3>
+                <p class="text-[10px] lg:text-label-md text-on-surface-muted truncate tabular-nums">
+                  ۶.۲۰ گرم<span class="mx-1 text-outline-strong">|</span>اجرت ۱۰٪<span class="hidden sm:inline"> • ۱۸ عیار</span>
+                </p>
+              </div>
+              <div class="pt-1.5 border-t border-outline-divider flex items-center justify-between gap-1.5">
+                <div class="min-w-0">
+                  <span class="product-price block text-[12.5px] sm:text-[13px] lg:text-title-md font-bold text-on-surface whitespace-nowrap tabular-nums"></span>
+                </div>
+                <button type="button" aria-label="افزودن به سبد خرید" class="add-to-cart-btn w-7 h-7 lg:w-9 lg:h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center hover:bg-gold hover:text-on-gold transition-colors shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 7h12l1 13H5L6 7z"></path>
+                    <path d="M9 7V6a3 3 0 016 0v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Related 4 -->
+          <article class="product-card group flex flex-col bg-surface-elevated border border-outline-subtle rounded-xl overflow-hidden w-[166px] sm:w-[200px] shrink-0 snap-start lg:w-auto hover:border-gold transition-colors" data-id="p8" data-title="گوشواره هاگی بافت‌دار" data-weight="2.65" data-fee="12" data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuC2zMgaZOtaSeTvPY7un1fo6oOSM6im8VAcQ05y9z4RFrHys1nT319nj-yFL0vU_OBF45fUH1uk3cb84iRhkJsh8nfG2PlX9HSCa_g0U0ECXFaggBxeC6082kCQTNHfBxscXhIUUXqzpFYbrfj8IR7Sm-__gwikxAjAj9hYTrtHZ_04C5PKM7vyBzz21Qhrx9RtmEtFQx1_4dhr5w8CKuwsj6DRwNMEpUA1iMzTLxI">
+            <div class="relative aspect-square bg-surface-media overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2zMgaZOtaSeTvPY7un1fo6oOSM6im8VAcQ05y9z4RFrHys1nT319nj-yFL0vU_OBF45fUH1uk3cb84iRhkJsh8nfG2PlX9HSCa_g0U0ECXFaggBxeC6082kCQTNHfBxscXhIUUXqzpFYbrfj8IR7Sm-__gwikxAjAj9hYTrtHZ_04C5PKM7vyBzz21Qhrx9RtmEtFQx1_4dhr5w8CKuwsj6DRwNMEpUA1iMzTLxI" alt="گوشواره هاگی بافت‌دار" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-gold-tint text-on-gold-tint text-[10px] font-semibold">محبوب</span>
+              <button type="button" aria-label="افزودن به علاقه‌مندی‌ها" class="wishlist-btn absolute top-2 left-2 w-7 h-7 rounded-full bg-surface-elevated/90 backdrop-blur-sm flex items-center justify-center text-on-surface-muted hover:text-gold-ink transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.35-9.33-8.36C.7 9.25 2.4 5 6.3 5c2.1 0 3.7 1.15 4.7 2.5C12 6.15 13.6 5 15.7 5c3.9 0 5.6 4.25 3.63 7.64C19 16.65 12 21 12 21z"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="p-2.5 lg:p-4 flex flex-col flex-1 justify-between gap-2 lg:gap-3">
+              <div class="space-y-1">
+                <h3 class="text-[13px] lg:text-title-md font-semibold text-on-surface truncate">گوشواره هاگی بافت‌دار</h3>
+                <p class="text-[10px] lg:text-label-md text-on-surface-muted truncate tabular-nums">
+                  ۲.۶۵ گرم<span class="mx-1 text-outline-strong">|</span>اجرت ۱۲٪<span class="hidden sm:inline"> • ۱۸ عیار</span>
+                </p>
+              </div>
+              <div class="pt-1.5 border-t border-outline-divider flex items-center justify-between gap-1.5">
+                <div class="min-w-0">
+                  <span class="product-price block text-[12.5px] sm:text-[13px] lg:text-title-md font-bold text-on-surface whitespace-nowrap tabular-nums"></span>
+                </div>
+                <button type="button" aria-label="افزودن به سبد خرید" class="add-to-cart-btn w-7 h-7 lg:w-9 lg:h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center hover:bg-gold hover:text-on-gold transition-colors shrink-0">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 7h12l1 13H5L6 7z"></path>
+                    <path d="M9 7V6a3 3 0 016 0v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Matches Home Shell) -->
+  <footer class="w-full bg-surface-sand text-on-surface border-t border-outline-sand pt-8 pb-24 lg:pt-14 lg:pb-8">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 lg:gap-8">
+        <div class="lg:col-span-2 space-y-3 pb-4 md:pb-0 border-b md:border-b-0 border-outline-sand">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full border border-gold/60 bg-surface-elevated flex items-center justify-center text-gold-ink shrink-0">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h12l4 6-10 12L2 9l4-6z"></path>
+                <path d="M2 9h20"></path>
+                <path d="M12 21L8.5 9 12 3l3.5 6L12 21z"></path>
+              </svg>
+            </span>
+            <span class="text-title-lg font-bold text-on-surface">فورتونا گلد</span>
+          </div>
+          <p class="text-body-sm text-on-surface-secondary leading-relaxed max-w-sm">
+            فورتونا گلد؛ تجربه‌ای مدرن و مطمئن از انتخاب و خرید طلا و جواهرات ظریف و ماندگار ۱۸ عیار با فاکتور رسمی.
+          </p>
+        </div>
+
+        <details class="footer-accordion border-b border-outline-sand md:border-b-0 pb-3 md:pb-0" open>
+          <summary class="flex items-center justify-between cursor-pointer md:cursor-default py-1 md:mb-3 text-title-md font-semibold text-on-surface">
+            <span>دسترسی سریع</span>
+            <svg class="accordion-chevron w-4 h-4 text-on-surface-muted transition-transform md:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </summary>
+          <ul class="pt-2 md:pt-0 space-y-2 text-body-sm text-on-surface-secondary">
+            <li><a href="../fortuna-gold-home/FortunaGoldHome.html#categories" class="hover:text-on-surface transition-colors">دسته‌بندی محصولات</a></li>
+            <li><a href="../fortuna-gold-home/FortunaGoldHome.html#newest-products" class="hover:text-on-surface transition-colors">جدیدترین‌ها</a></li>
+            <li><a href="../fortuna-gold-home/FortunaGoldHome.html#popular-products" class="hover:text-on-surface transition-colors">محبوب‌ترین‌ها</a></li>
+          </ul>
+        </details>
+
+        <details class="footer-accordion border-b border-outline-sand md:border-b-0 pb-3 md:pb-0" open>
+          <summary class="flex items-center justify-between cursor-pointer md:cursor-default py-1 md:mb-3 text-title-md font-semibold text-on-surface">
+            <span>خدمات مشتریان</span>
+            <svg class="accordion-chevron w-4 h-4 text-on-surface-muted transition-transform md:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </summary>
+          <ul class="pt-2 md:pt-0 space-y-2 text-body-sm text-on-surface-secondary">
+            <li><a href="../fortuna-gold-home/FortunaGoldHome.html#brand-story" class="hover:text-on-surface transition-colors">راهنمای خرید و سایز</a></li>
+            <li><a href="../fortuna-gold-home/FortunaGoldHome.html#gallery-map" class="hover:text-on-surface transition-colors">ارسال بیمه‌شده</a></li>
+            <li><a href="../fortuna-gold-home/FortunaGoldHome.html#gallery-map" class="hover:text-on-surface transition-colors">شرایط بازگشت کالا</a></li>
+          </ul>
+        </details>
+
+        <details class="footer-accordion border-b border-outline-sand md:border-b-0 pb-3 md:pb-0" open>
+          <summary class="flex items-center justify-between cursor-pointer md:cursor-default py-1 md:mb-3 text-title-md font-semibold text-on-surface">
+            <span>اطلاعات تماس</span>
+            <svg class="accordion-chevron w-4 h-4 text-on-surface-muted transition-transform md:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </summary>
+          <ul class="pt-2 md:pt-0 space-y-2 text-body-sm text-on-surface-secondary tabular-nums">
+            <li>تلفن: <span dir="ltr">۰۲۱-۲۲۶۵۴۳۲۰</span></li>
+            <li>نشانی: تهران، خیابان فرشته، مجتمع گالری فورتونا، طبقه همکف</li>
+            <li>ساعات کاری: ۱۰:۰۰ تا ۲۱:۰۰</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="mt-6 lg:mt-10 pt-5 border-t border-outline-sand flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5">
+          <div class="px-3 py-1.5 rounded-lg bg-surface-elevated border border-outline-subtle text-xs font-medium text-on-surface">اینماد</div>
+          <div class="px-3 py-1.5 rounded-lg bg-surface-elevated border border-outline-subtle text-xs font-medium text-on-surface">اتحادیه طلا</div>
+        </div>
+        <p class="text-label-md text-on-surface-muted text-center">
+          تمامی حقوق مادی و معنوی برای گالری فورتونا گلد محفوظ است © ۱۴۰۵
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE BUY BAR (lg:hidden) -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-elevated/95 backdrop-blur-md border-t border-outline-subtle h-[64px] px-4 flex items-center justify-between gap-3">
+    <button id="mobile-add-to-cart" type="button" class="flex-1 py-2.5 px-4 rounded-xl bg-primary text-on-primary text-xs font-semibold hover:bg-gold hover:text-on-gold transition-colors">
+      افزودن به سبد خرید
+    </button>
+    <div class="text-left shrink-0 tabular-nums">
+      <span class="block text-[10px] text-on-surface-muted">قیمت لحظه‌ای</span>
+      <strong id="mobile-sticky-price" class="text-[15px] font-bold text-on-surface">۱۲,۷۵۰,۰۰۰ تومان</strong>
+    </div>
+  </div>
+
+  <!-- SIZE GUIDE MODAL -->
+  <div id="size-guide-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" aria-hidden="true">
+    <div id="size-guide-backdrop" class="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+    <div class="relative w-full max-w-md bg-surface-elevated rounded-2xl border border-outline-subtle p-5 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between border-b border-outline-subtle pb-3">
+        <h3 class="text-title-md font-bold text-on-surface">جدول اجزا و وزن سرویس فورتونا</h3>
+        <button id="close-size-guide" type="button" class="w-7 h-7 rounded-full bg-surface-alabaster flex items-center justify-center text-xs">✕</button>
+      </div>
+      <p class="text-xs text-on-surface-secondary leading-relaxed">
+        اقلام همراه در هر ترکیب سرویس به شرح زیر است:
+      </p>
+      <div class="grid grid-cols-2 gap-2 text-xs text-center tabular-nums">
+        <div class="p-2 rounded-lg bg-surface-alabaster font-semibold">ترکیب</div>
+        <div class="p-2 rounded-lg bg-surface-alabaster font-semibold">اقلام و وزن تقریبی</div>
+        <div class="p-2 border-b border-outline-divider">نیم‌ست ۲ تکه</div><div class="p-2 border-b border-outline-divider">گردنبند + گوشواره (۷.۴۰ گرم)</div>
+        <div class="p-2 border-b border-outline-divider">ست ۳ تکه</div><div class="p-2 border-b border-outline-divider">+ دستبند هماهنگ (۱۱.۸۰ گرم)</div>
+        <div class="p-2">سرویس کامل ۴ تکه</div><div class="p-2">+ انگشتر هماهنگ (۱۴.۹۰ گرم)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div id="cart-backdrop" class="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+    <aside class="absolute inset-y-0 left-0 w-full max-w-sm bg-surface-elevated shadow-xl flex flex-col border-r border-outline-subtle">
+      <div class="p-4 border-b border-outline-subtle flex items-center justify-between">
+        <h3 class="text-title-lg font-bold text-on-surface">سبد خرید شما</h3>
+        <button id="close-cart-btn" type="button" aria-label="بستن سبد خرید" class="w-8 h-8 rounded-full bg-surface-alabaster flex items-center justify-center text-on-surface hover:bg-surface-sand">✕</button>
+      </div>
+      <div id="cart-items" class="flex-1 overflow-y-auto p-4 space-y-3">
+        <p class="text-body-sm text-on-surface-muted text-center py-10">سبد خرید شما در حال حاضر خالی است.</p>
+      </div>
+      <div class="p-4 border-t border-outline-subtle bg-surface space-y-3">
+        <div class="flex items-center justify-between text-body-md">
+          <span class="text-on-surface-secondary">جمع کل (بر اساس نرخ لحظه‌ای):</span>
+          <strong id="cart-total" class="font-bold text-on-surface tabular-nums">۰ تومان</strong>
+        </div>
+        <button type="button" class="w-full py-3 rounded-lg bg-primary text-on-primary text-body-sm font-semibold hover:bg-gold hover:text-on-gold transition-colors">
+          ادامه و ثبت سفارش
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    (function () {
+      const GOLD_RATE_PER_GRAM = 4650000;
+      const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      const toPersianDigits = (v) => String(v).replace(/\d/g, (d) => persianDigits[Number(d)]);
+      const round50k = (raw) => Math.round(raw / 50000) * 50000;
+      const formatToman = (amt) => toPersianDigits(Math.round(amt).toLocaleString('en-US')) + ' تومان';
+      const formatTomanInline = (amt) => `${toPersianDigits(Math.round(amt).toLocaleString('en-US'))}<span class="text-[10px] font-normal text-on-surface-secondary mr-0.5">تومان</span>`;
+
+      let baseWeight = 7.40;
+      let weightDelta = 0;
+      let currentSize = 'نیم‌ست (گردنبند + گوشواره)';
+      let currentVariant = '۴۵ سانتی‌متر';
+      let currentColor = 'زرد ۱۸ عیار';
+      const pdpFee = 15;
+
+      function updatePdpPrice() {
+        const totalWeight = Math.max(1.0, baseWeight + weightDelta);
+        const price = round50k(totalWeight * GOLD_RATE_PER_GRAM * (1 + pdpFee / 100));
+        document.getElementById('pdp-live-price').innerHTML = `${toPersianDigits(price.toLocaleString('en-US'))}<span class="text-xs font-normal text-on-surface-secondary mr-1">تومان</span>`;
+        document.getElementById('mobile-sticky-price').textContent = formatToman(price);
+        document.getElementById('pdp-weight').textContent = toPersianDigits(totalWeight.toFixed(2)) + ' گرم';
+        return price;
+      }
+      updatePdpPrice();
+
+      // Thumbnails
+      const mainImg = document.getElementById('main-product-img');
+      document.querySelectorAll('.thumb-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          mainImg.src = btn.dataset.src;
+          document.querySelectorAll('.thumb-btn').forEach((b) => {
+            b.classList.remove('ring-2', 'ring-gold');
+            b.classList.add('border', 'border-outline-subtle');
+          });
+          btn.classList.add('ring-2', 'ring-gold');
+          btn.classList.remove('border', 'border-outline-subtle');
+        });
+      });
+
+      // Color selector
+      document.querySelectorAll('.color-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentColor = btn.dataset.color;
+          document.getElementById('selected-color-label').textContent = currentColor;
+          document.querySelectorAll('.color-btn').forEach((b) => {
+            b.classList.remove('border-2', 'border-gold', 'text-on-surface');
+            b.classList.add('border', 'border-outline-subtle', 'text-on-surface-secondary');
+          });
+          btn.classList.add('border-2', 'border-gold', 'text-on-surface');
+          btn.classList.remove('border', 'border-outline-subtle', 'text-on-surface-secondary');
+        });
+      });
+
+      // Set configuration selector
+      document.querySelectorAll('.size-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentSize = btn.dataset.size;
+          baseWeight = parseFloat(btn.dataset.weight);
+          document.getElementById('selected-size-label').textContent = currentSize;
+          document.querySelectorAll('.size-btn').forEach((b) => {
+            b.classList.remove('border-2', 'border-gold', 'bg-gold-tint/40', 'font-bold', 'text-on-surface');
+            b.classList.add('border', 'border-outline-subtle', 'bg-surface-elevated', 'font-medium', 'text-on-surface-secondary');
+          });
+          btn.classList.add('border-2', 'border-gold', 'bg-gold-tint/40', 'font-bold', 'text-on-surface');
+          btn.classList.remove('border', 'border-outline-subtle', 'bg-surface-elevated', 'font-medium', 'text-on-surface-secondary');
+          updatePdpPrice();
+        });
+      });
+
+      // Chain length selector
+      document.querySelectorAll('.variant-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentVariant = btn.dataset.variant;
+          weightDelta = parseFloat(btn.dataset.weightDelta || '0');
+          document.getElementById('selected-variant-label').textContent = currentVariant;
+          document.querySelectorAll('.variant-btn').forEach((b) => {
+            b.classList.remove('border-2', 'border-gold', 'bg-gold-tint/40', 'font-bold', 'text-on-surface');
+            b.classList.add('border', 'border-outline-subtle', 'bg-surface-elevated', 'font-medium', 'text-on-surface-secondary');
+          });
+          btn.classList.add('border-2', 'border-gold', 'bg-gold-tint/40', 'font-bold', 'text-on-surface');
+          btn.classList.remove('border', 'border-outline-subtle', 'bg-surface-elevated', 'font-medium', 'text-on-surface-secondary');
+          updatePdpPrice();
+        });
+      });
+
+      // Tabs
+      document.querySelectorAll('.pdp-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.tab;
+          document.querySelectorAll('.pdp-tab-btn').forEach((b) => {
+            b.classList.remove('font-semibold', 'text-gold-ink', 'border-b-2', 'border-gold');
+            b.classList.add('font-medium', 'text-on-surface-muted');
+          });
+          btn.classList.add('font-semibold', 'text-gold-ink', 'border-b-2', 'border-gold');
+          btn.classList.remove('font-medium', 'text-on-surface-muted');
+          document.querySelectorAll('.pdp-tab-panel').forEach((p) => p.classList.add('hidden'));
+          document.getElementById('tab-' + target).classList.remove('hidden');
+        });
+      });
+
+      // Related product prices
+      document.querySelectorAll('.product-card').forEach((card) => {
+        const w = parseFloat(card.dataset.weight || '0');
+        const f = parseFloat(card.dataset.fee || '0');
+        const priceEl = card.querySelector('.product-price');
+        if (priceEl) priceEl.innerHTML = formatTomanInline(round50k(w * GOLD_RATE_PER_GRAM * (1 + f / 100)));
+      });
+
+      // Badges & Wishlist
+      function updateBadge(el, count) {
+        if (!el) return;
+        el.textContent = toPersianDigits(count);
+        el.classList.toggle('hidden', count === 0);
+        el.classList.toggle('flex', count > 0);
+      }
+
+      let wishlistCount = 0;
+      const wishlistBadge = document.getElementById('wishlist-badge');
+      document.querySelectorAll('.wishlist-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const svg = btn.querySelector('svg');
+          const active = btn.classList.toggle('is-wished');
+          wishlistCount = active ? wishlistCount + 1 : Math.max(0, wishlistCount - 1);
+          svg.setAttribute('fill', active ? '#B89352' : 'none');
+          svg.setAttribute('stroke', active ? '#78591E' : 'currentColor');
+          updateBadge(wishlistBadge, wishlistCount);
+        });
+      });
+
+      // Cart Drawer
+      const cart = [];
+      const cartDrawer = document.getElementById('cart-drawer');
+      const cartBadge = document.getElementById('cart-badge');
+      const cartItemsEl = document.getElementById('cart-items');
+      const cartTotalEl = document.getElementById('cart-total');
+
+      const openCart = () => cartDrawer.classList.remove('hidden');
+      const closeCart = () => cartDrawer.classList.add('hidden');
+
+      function renderCart() {
+        const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+        updateBadge(cartBadge, totalQty);
+        if (cart.length === 0) {
+          cartItemsEl.innerHTML = '<p class="text-body-sm text-on-surface-muted text-center py-10">سبد خرید شما در حال حاضر خالی است.</p>';
+          cartTotalEl.textContent = '۰ تومان';
+          return;
+        }
+        let total = 0;
+        cartItemsEl.innerHTML = cart.map((item, idx) => {
+          total += item.price * item.qty;
+          return `
+            <div class="flex items-center gap-3 p-2.5 rounded-xl bg-surface border border-outline-subtle">
+              <img src="${item.img}" alt="${item.title}" class="w-14 h-14 rounded-lg object-cover shrink-0" />
+              <div class="flex-1 min-w-0">
+                <p class="text-xs font-semibold text-on-surface truncate">${item.title}</p>
+                <p class="text-[11px] text-gold-ink font-medium tabular-nums mt-0.5">${formatToman(item.price)}</p>
+                <div class="flex items-center gap-2 mt-1.5">
+                  <button type="button" data-idx="${idx}" data-delta="-1" class="cart-qty-btn w-6 h-6 rounded bg-surface-alabaster text-xs font-bold">-</button>
+                  <span class="text-xs font-medium tabular-nums">${toPersianDigits(item.qty)}</span>
+                  <button type="button" data-idx="${idx}" data-delta="1" class="cart-qty-btn w-6 h-6 rounded bg-surface-alabaster text-xs font-bold">+</button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+        cartTotalEl.textContent = formatToman(total);
+        cartItemsEl.querySelectorAll('.cart-qty-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.idx);
+            cart[idx].qty += Number(btn.dataset.delta);
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            renderCart();
+          });
+        });
+      }
+
+      function addMainProduct() {
+        const id = `set-${currentSize}-${currentVariant}-${currentColor}`;
+        const existing = cart.find((i) => i.id === id);
+        if (existing) existing.qty += 1;
+        else cart.push({
+          id,
+          title: `سرویس امضا (${currentSize})`,
+          img: mainImg.src,
+          price: updatePdpPrice(),
+          qty: 1
+        });
+        renderCart();
+        openCart();
+      }
+
+      document.getElementById('desktop-add-to-cart').addEventListener('click', addMainProduct);
+      document.getElementById('mobile-add-to-cart').addEventListener('click', addMainProduct);
+      document.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.product-card');
+          const price = round50k(parseFloat(card.dataset.weight) * GOLD_RATE_PER_GRAM * (1 + parseFloat(card.dataset.fee) / 100));
+          const existing = cart.find((i) => i.id === card.dataset.id);
+          if (existing) existing.qty += 1;
+          else cart.push({ id: card.dataset.id, title: card.dataset.title, img: card.dataset.img, price, qty: 1 });
+          renderCart();
+          openCart();
+        });
+      });
+
+      document.getElementById('header-cart-btn').addEventListener('click', openCart);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCart);
+      document.getElementById('cart-backdrop').addEventListener('click', closeCart);
+
+      // Size guide modal
+      const sizeModal = document.getElementById('size-guide-modal');
+      document.getElementById('open-size-guide').addEventListener('click', () => {
+        sizeModal.classList.remove('hidden');
+        sizeModal.classList.add('flex');
+      });
+      const closeSizeModal = () => {
+        sizeModal.classList.add('hidden');
+        sizeModal.classList.remove('flex');
+      };
+      document.getElementById('close-size-guide').addEventListener('click', closeSizeModal);
+      document.getElementById('size-guide-backdrop').addEventListener('click', closeSizeModal);
+
+      // Footer accordions
+      function syncFooterAccordions() {
+        const isMobile = window.innerWidth < 768;
+        document.querySelectorAll('.footer-accordion').forEach((d) => {
+          if (isMobile) d.removeAttribute('open');
+          else d.setAttribute('open', '');
+        });
+      }
+      syncFooterAccordions();
+      window.addEventListener('resize', syncFooterAccordions);
+    })();
+  </script>
+
+
+</body></html>
